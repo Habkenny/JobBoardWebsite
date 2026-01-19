@@ -33,7 +33,7 @@ function App() {
       <AuthProvider>
         <BookmarkProvider>
           <QueryClientProvider client={queryClient}>
-            <Router basename="/Job-Board-Website">
+            <Router basename="/JobBoardWebsite">
               <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
                 <Navbar />
                 <Routes>
